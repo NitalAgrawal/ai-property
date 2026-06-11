@@ -8,7 +8,7 @@ export const callLLM = async (prompt) => {
         "HTTP-Referer": "http://localhost:5173"
       },
       body: JSON.stringify({
-        model: "meta-llama/llama-3.3-70b-instruct:free",
+        model: "google/gemma-3-27b-it:free",
         messages: [{ role: "user", content: prompt }],
         max_tokens: 500
       })
