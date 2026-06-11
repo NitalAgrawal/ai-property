@@ -6,7 +6,7 @@ search prototype built for the 360 Ghar internship assignment.
 ---
 
 ## Live Demo
-[Add your deployed URL here]
+ai-property-adx0k30et-nitalagrawals-projects.vercel.app
 
 ---
 
